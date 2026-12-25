@@ -1,5 +1,5 @@
 ﻿// Laterani Study - Unified Service Worker (Offline Cache & Fresh JSON Sync)
-const CACHE_NAME = 'hihi-bamhuyet-v2.16-neobrutalism';
+const CACHE_NAME = 'hihi-bamhuyet-v2.17-neobrutalism';
 const CACHE_PREFIX = 'hihi-bamhuyet-';
 const STATIC_ASSETS = [
   './',
